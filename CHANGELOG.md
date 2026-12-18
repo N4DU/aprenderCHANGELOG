@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-18
+
 ### Added
 
 - File `numbers.txt` with the number 1.
+
+[Unreleased]: https://github.com/N4DU/aprenderCHANGELOG/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/YN4DU/aprenderCHANGELOG/releases/tag/v0.1.0
