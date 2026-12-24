@@ -7,28 +7,16 @@
 
 <!-- Badges -->
 <p align="center">
-
-  <!-- Repositorio -->
   <a href="./LICENSE"><img alt="License" src="https://img.shields.io/github/license/N4DU/aprenderCHANGELOG"></a>
   <img alt="Top language" src="https://img.shields.io/github/languages/top/N4DU/aprenderCHANGELOG">
   <img alt="Language count" src="https://img.shields.io/github/languages/count/N4DU/aprenderCHANGELOG">
-
-  <!-- Actividad -->
   <a href="https://github.com/N4DU/aprenderCHANGELOG/commits"><img alt="Last commit" src="https://img.shields.io/github/last-commit/N4DU/aprenderCHANGELOG"></a>
   <img alt="Created at" src="https://img.shields.io/github/created-at/N4DU/aprenderCHANGELOG">
-
-  <!-- Comunidad -->
   <a href="https://github.com/N4DU/aprenderCHANGELOG/graphs/contributors"><img alt="Contributors" src="https://img.shields.io/github/contributors/N4DU/aprenderCHANGELOG"></a>
-
-  <!-- Issues y PRs -->
   <a href="https://github.com/N4DU/aprenderCHANGELOG/issues?q=is%3Aissue+is%3Aclosed"><img alt="Issues closed" src="https://img.shields.io/github/issues-closed/N4DU/aprenderCHANGELOG"></a>
   <a href="https://github.com/N4DU/aprenderCHANGELOG/pulls?q=is%3Apr+is%3Aclosed"><img alt="Pull requests closed" src="https://img.shields.io/github/issues-pr-closed/N4DU/aprenderCHANGELOG"></a>
-
-  <!-- Releases -->
   <a href="https://github.com/N4DU/aprenderCHANGELOG/releases"><img alt="Release" src="https://img.shields.io/github/v/release/N4DU/aprenderCHANGELOG"></a>
   <a href="https://github.com/N4DU/aprenderCHANGELOG/releases"><img alt="Release date" src="https://img.shields.io/github/release-date/N4DU/aprenderCHANGELOG"></a>
-
-  <!-- Usuario -->
   <a href="https://github.com/N4DU"><img alt="Followers" src="https://img.shields.io/github/followers/N4DU"></a>
 </p>
      
