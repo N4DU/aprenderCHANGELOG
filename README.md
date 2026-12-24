@@ -14,7 +14,7 @@
 <p align="center">
 
   <!-- Repositorio -->
-  <a href="./LICENSE"><img alt="License" src="https://img.shields.io/github/license/N4DU/aprenderCHANGELOG"></a>
+  <a href="./LICENSE"><img alt="License" src="https://img.shields.io/github/license/N4DU/aprenderCHANGELOG?v=1"></a>
   <img alt="Repo size" src="https://img.shields.io/github/repo-size/N4DU/aprenderCHANGELOG">
   <img alt="Code size" src="https://img.shields.io/github/languages/code-size/N4DU/aprenderCHANGELOG">
   <img alt="Top language" src="https://img.shields.io/github/languages/top/N4DU/aprenderCHANGELOG">
